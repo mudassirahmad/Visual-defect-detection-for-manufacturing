@@ -1,0 +1,23 @@
+{
+  "classes": [
+    "bottle",
+    "cable",
+    "metal_nut",
+    "pill",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "screw",
+    "tile",
+    "toothbrush",
+    "transistor",
+    "wood",
+    "zipper",
+    "unknown"
+  ],
+  "image_size": 224,
+  "val_acc": 1.0,
+  "weights": "/content/vdd/models/router/router.pt"
+}
