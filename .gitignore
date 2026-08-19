@@ -15,7 +15,6 @@ data/yolo/
 data/shifts/
 data/processed/
 dataset/
-models/
 *.zip
 
 # Runtime
