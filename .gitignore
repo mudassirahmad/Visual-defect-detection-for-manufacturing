@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+
+# Generated data (keep raw MVTec in dataset/ locally)
+data/yolo/
+data/shifts/
+data/processed/
+dataset/
+models/
+*.zip
+
+# Runtime
+logs/
+*.db
+app/data/*.db
+
+# OS / Jupyter
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/

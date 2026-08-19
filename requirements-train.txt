@@ -1,0 +1,4 @@
+# Extra deps for Colab/Kaggle training (not required for local CPU demo serve)
+ultralytics>=8.3.0
+anomalib>=1.2.0
+albumentations>=1.4.0

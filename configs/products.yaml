@@ -1,0 +1,231 @@
+﻿project:
+  name: visual-defect-detection
+  dataset_root: dataset
+  models_root: models
+  demo_mode_if_missing_weights: true
+router:
+  weights: models/router/router.pt
+  classes:
+  - bottle
+  - cable
+  - metal_nut
+  - pill
+  - capsule
+  - carpet
+  - grid
+  - hazelnut
+  - leather
+  - screw
+  - tile
+  - toothbrush
+  - transistor
+  - wood
+  - zipper
+  - unknown
+  confidence_threshold: 0.55
+  image_size: 224
+defaults:
+  thresholds:
+    yolo_conf: 0.35
+    anomaly: 0.25
+    review: 0.45
+    router: 0.55
+x_thresholds: &id001
+  yolo_conf: 0.35
+  anomaly: 0.25
+  review: 0.45
+products:
+  bottle:
+    enabled: true
+    wave: all
+    display_name: Bottle
+    yolo_weights: models/yolo/bottle/best.pt
+    patchcore_dir: models/patchcore/bottle
+    defect_classes:
+    - broken_large
+    - broken_small
+    - contamination
+    thresholds: *id001
+  cable:
+    enabled: true
+    wave: all
+    display_name: Cable
+    yolo_weights: models/yolo/cable/best.pt
+    patchcore_dir: models/patchcore/cable
+    defect_classes:
+    - bent_wire
+    - cable_swap
+    - combined
+    - cut_inner_insulation
+    - cut_outer_insulation
+    - missing_cable
+    - missing_wire
+    - poke_insulation
+    thresholds: *id001
+  metal_nut:
+    enabled: true
+    wave: all
+    display_name: Metal Nut
+    yolo_weights: models/yolo/metal_nut/best.pt
+    patchcore_dir: models/patchcore/metal_nut
+    defect_classes:
+    - bent
+    - color
+    - flip
+    - scratch
+    thresholds: *id001
+  pill:
+    enabled: true
+    wave: all
+    display_name: Pill
+    yolo_weights: models/yolo/pill/best.pt
+    patchcore_dir: models/patchcore/pill
+    defect_classes:
+    - color
+    - combined
+    - contamination
+    - crack
+    - faulty_imprint
+    - pill_type
+    - scratch
+    thresholds: *id001
+  capsule:
+    enabled: true
+    wave: all
+    display_name: Capsule
+    yolo_weights: models/yolo/capsule/best.pt
+    patchcore_dir: models/patchcore/capsule
+    defect_classes:
+    - crack
+    - faulty_imprint
+    - poke
+    - scratch
+    - squeeze
+    thresholds: *id001
+  carpet:
+    enabled: true
+    wave: all
+    display_name: Carpet
+    yolo_weights: models/yolo/carpet/best.pt
+    patchcore_dir: models/patchcore/carpet
+    defect_classes:
+    - color
+    - cut
+    - hole
+    - metal_contamination
+    - thread
+    thresholds: *id001
+  grid:
+    enabled: true
+    wave: all
+    display_name: Grid
+    yolo_weights: models/yolo/grid/best.pt
+    patchcore_dir: models/patchcore/grid
+    defect_classes:
+    - bent
+    - broken
+    - glue
+    - metal_contamination
+    - thread
+    thresholds: *id001
+  hazelnut:
+    enabled: true
+    wave: all
+    display_name: Hazelnut
+    yolo_weights: models/yolo/hazelnut/best.pt
+    patchcore_dir: models/patchcore/hazelnut
+    defect_classes:
+    - crack
+    - cut
+    - hole
+    - print
+    thresholds: *id001
+  leather:
+    enabled: true
+    wave: all
+    display_name: Leather
+    yolo_weights: models/yolo/leather/best.pt
+    patchcore_dir: models/patchcore/leather
+    defect_classes:
+    - color
+    - cut
+    - fold
+    - glue
+    - poke
+    thresholds: *id001
+  screw:
+    enabled: true
+    wave: all
+    display_name: Screw
+    yolo_weights: models/yolo/screw/best.pt
+    patchcore_dir: models/patchcore/screw
+    defect_classes:
+    - manipulated_front
+    - scratch_head
+    - scratch_neck
+    - thread_side
+    - thread_top
+    thresholds: *id001
+  tile:
+    enabled: true
+    wave: all
+    display_name: Tile
+    yolo_weights: models/yolo/tile/best.pt
+    patchcore_dir: models/patchcore/tile
+    defect_classes:
+    - crack
+    - glue_strip
+    - gray_stroke
+    - oil
+    - rough
+    thresholds: *id001
+  toothbrush:
+    enabled: true
+    wave: all
+    display_name: Toothbrush
+    yolo_weights: models/yolo/toothbrush/best.pt
+    patchcore_dir: models/patchcore/toothbrush
+    defect_classes:
+    - defective
+    thresholds: *id001
+  transistor:
+    enabled: true
+    wave: all
+    display_name: Transistor
+    yolo_weights: models/yolo/transistor/best.pt
+    patchcore_dir: models/patchcore/transistor
+    defect_classes:
+    - bent_lead
+    - cut_lead
+    - damaged_case
+    - misplaced
+    thresholds: *id001
+  wood:
+    enabled: true
+    wave: all
+    display_name: Wood
+    yolo_weights: models/yolo/wood/best.pt
+    patchcore_dir: models/patchcore/wood
+    defect_classes:
+    - color
+    - combined
+    - hole
+    - liquid
+    - scratch
+    thresholds: *id001
+  zipper:
+    enabled: true
+    wave: all
+    display_name: Zipper
+    yolo_weights: models/yolo/zipper/best.pt
+    patchcore_dir: models/patchcore/zipper
+    defect_classes:
+    - broken_teeth
+    - combined
+    - fabric_border
+    - fabric_interior
+    - rough
+    - split_teeth
+    - squeezed_teeth
+    thresholds: *id001
+
