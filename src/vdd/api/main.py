@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from fastapi import FastAPI, File, Form, HTTPException, UploadFile
+from fastapi.responses import RedirectResponse
 
 from vdd import __version__
 from vdd.api.schemas import HealthOut, PredictOut, ProductOut
@@ -19,6 +20,11 @@ app = FastAPI(
     version=__version__,
     description="YOLO (known defects) + PatchCore (unknown anomalies) + confidence routing",
 )
+
+
+@app.get("/")
+def root() -> RedirectResponse:
+    return RedirectResponse(url="/docs")
 
 
 @app.get("/health", response_model=HealthOut)

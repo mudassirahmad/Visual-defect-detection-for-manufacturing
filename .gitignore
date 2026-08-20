@@ -8,7 +8,9 @@ venv/
 .mypy_cache/
 .ruff_cache/
 .idea/
-.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
 
 # Generated data (keep raw MVTec in dataset/ locally)
 data/yolo/
